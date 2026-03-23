@@ -1,0 +1,19 @@
+{
+  "name": "dribbble-reference-cli",
+  "version": "0.1.0",
+  "description": "Headless Chrome CLI for collecting Dribbble references.",
+  "type": "module",
+  "bin": {
+    "dribble": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/cli.mjs",
+    "check": "node --check ./src/cli.mjs && node --check ./src/dribbbleHarvester.mjs && node --check ./src/findChrome.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "^1.53.2"
+  }
+}
